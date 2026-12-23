@@ -48,4 +48,6 @@ clearResultsAcronis.addEventListener('click', function() {
 
     resultp.innerText = ''
 
+    document.getElementById("calculator-forms").reset();
+
 })
