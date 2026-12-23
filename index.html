@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css"></style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
     <title>Calculadora de taxa de compactação aproximada Acronis</title>
 </head>
 <body>
@@ -15,26 +18,39 @@
 
     </header>
     <main>
-        <section>
-            <div>
-                    <form>
+        <section id="form-section">
 
-                        <label for="compacted-data">Insira o tamanho do dado compactado</label><br>
-                        <input type="text" id="compacted-data" name="compacted-data" ><br>
+                <div id="form-div">
+
+                    <img src="img/acronis-logo.png" alt="Acronis" id="logo-acronis">
+
+                    <form id="calculator-forms">
+
                         <label for="compacted-without-data">Insira o tamanho do dado sem compactação</label><br>
-                        <input type="text" id="compacted-without-data" name="compacted-without-data"><br>
+                        <input type="text" id="compacted-without-data" name="compacted-without-data" placeholder="Insira os dados em formato Gibabytes"><br>
+                        <label for="compacted-data">Insira o tamanho do dado compactado</label><br>
+                        <input type="text" id="compacted-data" name="compacted-data" placeholder="Insira os dados em formato Gibabytes "><br>
                         <button type="button" id="run-compression-acronis">ENVIAR</button>
                         <button type="button" id="clear-results-acronis">LIMPAR</button>
 
                     </form>
+
+                    <p id="result-acronis"></p>
+
                 </div>
         </section>
     </main>
     <footer>
 
-
+        <section>
+            <div>
+                <p>© 2026 Gustavo Rosetto. Código aberto</p>
+            </div>
+        </section>
 
     </footer>
     <script src="script.js"></script>
+
+
 </body>
 </html>
