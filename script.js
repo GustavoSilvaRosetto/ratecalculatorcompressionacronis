@@ -1,4 +1,4 @@
-function compressionAcronis(originalCompacted,originalSize) {
+function compressionAcronis(originalSize,originalCompacted) {
 
     const calculator = ( (originalSize - originalCompacted) / originalSize ) * 100;
 
@@ -14,34 +14,38 @@ const inputRunCompressionAcronis = document.getElementById('run-compression-acro
 
 const clearResultsAcronis = document.getElementById('clear-results-acronis')
 
-const resultp = document.createElement('p')
+const resultp = document.getElementById('result-acronis')
 
 inputRunCompressionAcronis.addEventListener('click', function() {
 
     const compacted = (inputCompactedData.value);
     const original = (inputCompactedWithoutData.value);
 
-    if (compacted.includes(',') || original.includes(',')) {
+    if (compacted.length === 0 || original.length === 0) {
+
+        resultp.innerText = 'Por favor insira dados'
+
+    }
+
+    else if (compacted.includes(',') || original.includes(',')) {
 
         resultp.innerText = 'Por favor insira números quebrados com ponto'
-        document.body.append(resultp);
 
     } else if (isNaN(compacted) || isNaN(original)) {
 
         resultp.innerText = 'Por favor só insira números'
-        document.body.append(resultp);
 
     } else {
 
-        resultp.innerText = `Taxa de compactação foi de: ${compressionAcronis(compacted, original)}`
-        document.body.append(resultp);
+        resultp.innerText = `Taxa de compactação foi de: ${compressionAcronis(original,compacted)}`
 
     }
 
+
 } )
 
-clearResultsAcronis.addEventListener('click', function(){
+clearResultsAcronis.addEventListener('click', function() {
 
-    resultp.remove();
+    resultp.innerText = ''
 
 })
