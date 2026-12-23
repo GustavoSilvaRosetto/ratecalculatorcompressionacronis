@@ -46,10 +46,10 @@ inputRunCompressionAcronis.addEventListener('click', function() {
 
 clearResultsAcronis.addEventListener('click', function() {
 
-    resultp.innerText = ''
+    resultp.innerText = '';
 
-    inputCompactedData.innerText = ''
+    inputCompactedData.value = '';
 
-    inputCompactedWithoutData.innerText = ''
+    inputCompactedWithoutData.value = '';
     
 })
